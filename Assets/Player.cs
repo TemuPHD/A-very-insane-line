@@ -21,6 +21,7 @@ public class Player : MonoBehaviour
     public static bool YourHOTnow = false;
     public static bool riskreward = false;
     public static bool swapstoleagain = false;
+    public static bool SwapsideB = false;
     public static float PlaYer = 0;
     public static float Ascents = 0;
     public static float BestAscents = 0;
@@ -44,6 +45,17 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (Input.GetKeyDown(KeyCode.W))
+        {
+           if(Player.SwapsideB == true)
+            {
+                SwapsideB = false;
+            }
+            else
+            {
+                SwapsideB = true;
+            }
+        }
         if(Player.choice1 == 3)
         {
             optionlock = 0;
