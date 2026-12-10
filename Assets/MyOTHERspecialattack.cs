@@ -33,7 +33,7 @@ public class MyOTHERspecialattack : MonoBehaviour
                     gameObject.transform.position = new Vector3(139.24f,distancedown-0.05f,13.33f);
             }
 
-            if(distancedown <= -42.51)
+            if(distancedown <= -49.51)
                     {
                         gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);
                     }
@@ -47,7 +47,7 @@ public class MyOTHERspecialattack : MonoBehaviour
         {
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(MyOTHERspecialattack.distancedown))
             {
-                Deathrise.Charred = true;
+                MYspecialattack.blueheatrise = MYspecialattack.blueheatrise+0.075f;
             }
         }
     }

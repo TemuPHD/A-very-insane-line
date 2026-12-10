@@ -41,6 +41,12 @@ public class Button7 : MonoBehaviour
         {
                     OPENUP = true;}
                 }
+                if(Mathf.Floor(Player.PlaYer) == Mathf.Round(location))
+                {
+                    if (Input.GetKeyDown(KeyCode.Space))
+        {
+                    OPENUP = true;}
+                }
                 }
                 else
                 {

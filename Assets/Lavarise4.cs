@@ -49,6 +49,34 @@ public class Lavarise4 : MonoBehaviour
                 placelock = false;
             gameObject.transform.position = new Vector3(999.37f,-99.85f,99.47f);
                 }
+                if(Mathf.Round(Button.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button2.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button3.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button4.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button5.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button6.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button7.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
             }
             else
             {

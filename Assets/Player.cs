@@ -22,6 +22,10 @@ public class Player : MonoBehaviour
     public static bool riskreward = false;
     public static bool swapstoleagain = false;
     public static bool SwapsideB = false;
+    public static bool Flickerbar = false;
+    public static bool audio = false;
+    public static bool Audioset = false;
+    public static bool Eleven = false;
     public static float PlaYer = 0;
     public static float Ascents = 0;
     public static float BestAscents = 0;
@@ -29,9 +33,11 @@ public class Player : MonoBehaviour
     public static float choice2 = 0;
     public static float choice3 = 0;
     public static float optionlock = 0;
+    public static float volume = 0.7f;
     private bool choicelock = false;
     private bool deathlock = false;
     private bool singleuse = false;
+    private bool dualcheck = false;
     
     // Start is called before the first frame update
     void Start()
@@ -102,6 +108,27 @@ public class Player : MonoBehaviour
             rb.velocity = new Vector3(0f,0f,0f);
             ismoving = false;
         }
+        if(Swapgate.Stun == true)
+        {
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,0f,0f);
+            ismoving = false;
+        }
+        if(Swapgate2.Stun == true)
+        {
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,0f,0f);
+            ismoving = false;
+        }
+        if(SwapgateBside.Stun == true)
+        {
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,0f,0f);
+            ismoving = false;
+        }
         if(Gate2.Stun == true)
         {
             UnityEngine.Rigidbody rb;
@@ -147,11 +174,20 @@ public class Player : MonoBehaviour
         PlaYer = gameObject.transform.position.y;
         if (Input.GetKeyDown(KeyCode.W))
         {
+            if(Audioset == false){
             if(Gate.Stun == false){
             UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
             rb.velocity = new Vector3(0f,5.0f,0f);
             ismoving = true;
+            }
+            }
+            else
+            {
+               UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,2.0f,0f);
+            ismoving = true; 
             }
         }
         if (Input.GetKeyDown(KeyCode.Space))
@@ -175,10 +211,12 @@ public class Player : MonoBehaviour
                 }
             }
             if(Player.Online == false){
+                if(Player.Audioset == false){
             if(Mathf.Round(PlaYer) == 7)
             {
                 myAudioSource = GetComponent<AudioSource>();
             myAudioSource.Play();
+            audio = true;
             Player.Online = true;
             gameObject.transform.position = new Vector3(139.37f,-37.85f,12.47f);
             }
@@ -187,6 +225,30 @@ public class Player : MonoBehaviour
                 Player.Online = true;
                 gameObject.transform.position = new Vector3(139.37f,-37.85f,12.47f);
             }
+            if(Mathf.Floor(PlaYer) == 1)
+                {
+                    Audioset = true;
+                    gameObject.transform.position = new Vector3(-123.73f,1f,12.17f);
+                }
+                }
+                else
+                {
+                    //volume = PlaYer*0.1f;
+                    if(Player.ismoving == false)
+                    {
+                        if (Input.GetKeyDown(KeyCode.Space))
+                        {
+                            if(dualcheck == true){
+                            Audioset = false;
+                            gameObject.transform.position = new Vector3(-0.14f,-7.95f,12.47f);
+                            }
+                            else
+                            {
+                                dualcheck = true;
+                            }
+                        }
+                        }
+                }
             }
         }
         if(Player.Online == false){
@@ -211,6 +273,14 @@ public class Player : MonoBehaviour
         }
         if(Crank.choicetime == true)
         {
+            if(CinematicText.Shopgone == true)
+            {
+                choicelock = true;
+                Crank.choicetime = false;
+                    Player.crankitup = false;
+                    gameObject.transform.position = new Vector3(139.37f,-37.85f,12.47f);
+            }
+            if(Player.Eleven == false){
             if(choicelock == false){
             gameObject.transform.position = new Vector3(386.2f,-8.71f,12.47f);
             UnityEngine.Rigidbody rb;
@@ -224,6 +294,20 @@ public class Player : MonoBehaviour
             }
             if (Input.GetKeyDown(KeyCode.Space))
             {
+                if(choice1 == 3)
+                {
+                    if(choice2 == 3)
+                    {
+                        if(choice3 == 3)
+                        {
+                            if(Mathf.Round(PlaYer) == 5)
+                            {
+                                Eleven = true;
+                                gameObject.transform.position = new Vector3(386.2f,-9998.71f,12.47f);
+                            }
+                        }
+                    }
+                }
                 if(Player.Ascents == 1){
                 if(Mathf.Round(PlaYer) == 13)
                 {
@@ -306,7 +390,7 @@ public class Player : MonoBehaviour
                     Player.crankitup = false;
                     singleuse = true;
                     gameObject.transform.position = new Vector3(139.37f,-37.85f,12.47f);
-                    choice2 = 2;
+                    choice2 = 3;
                                 }
                             }
                     }
@@ -335,10 +419,23 @@ public class Player : MonoBehaviour
                     choice3 = 2;
                                 }
                             }
+                            if(choice3 == 2)
+                            {
+                                if(singleuse == false)
+                                {
+                                    Flickerbar = true;
+                    Crank.choicetime = false;
+                    Player.crankitup = false;
+                    singleuse = true;
+                    gameObject.transform.position = new Vector3(139.37f,-37.85f,12.47f);
+                    choice3 = 3;
+                                }
+                            }
                     }
                     }
                 }
             }
+        }
         }
         else
         {
@@ -382,6 +479,9 @@ public class Player : MonoBehaviour
                     YourHOTnow = false;
                     riskreward = false;
                     swapstoleagain = false;
+                    Flickerbar = false;
+                    audio = false;
+                    Eleven = false;
                 }
         }
             
@@ -409,5 +509,24 @@ public class Player : MonoBehaviour
             rb.velocity = new Vector3(0f,9.0f,0f);
             Jarvisactivatespeedgear3.SPEEDTIME = false;
         }
+        if(Player.Ascents >= 7)
+        {
+            myAudioSource = GetComponent<AudioSource>();
+            myAudioSource.Stop();
+        }
+        if(Player.ismoving == true)
+        {
+            dualcheck = false;
+        }
+        if(Player.Audioset == true)
+        {
+            volume = PlaYer*0.1f;
+                                if(PlaYer >= 10)
+                    {
+                        gameObject.transform.position = new Vector3(-123.73f,1f,12.17f);
+                    }
+        }
+        myAudioSource = GetComponent<AudioSource>();
+        myAudioSource.volume = Player.volume;
     }
 }

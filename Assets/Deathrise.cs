@@ -4,8 +4,10 @@ using UnityEngine;
 
 public class Deathrise : MonoBehaviour
 {
+    AudioSource myAudioSource;
     Rigidbody m_Rigidbody;
     public static bool Charred = false;
+    private bool spamprev = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -28,7 +30,23 @@ private void OnCollisionEnter(Collision collision)
         {
             if(Player.crankitup == false)
             {
-                gameObject.transform.position = new Vector3(139.2f,gameObject.transform.position.y+0.015f+Lavarise.heatitup,13.4f);
+                if(Player.Eleven == true)
+                {
+                    if(Player.ismoving == true)
+                {
+                  gameObject.transform.position = new Vector3(139.2f,gameObject.transform.position.y+0.01f+Lavarise.heatitup+MYspecialattack.blueheatrise+Alpyhuspecialattack.orangeattack+(Player.Ascents-11)*0.015f,13.4f);  
+                }
+                else
+                gameObject.transform.position = new Vector3(139.2f,gameObject.transform.position.y+0.015f+Lavarise.heatitup+MYspecialattack.blueheatrise+Alpyhuspecialattack.orangeattack+(Player.Ascents-11)*0.015f,13.4f);
+                }
+                else{
+                if(Player.ismoving == true)
+                {
+                  gameObject.transform.position = new Vector3(139.2f,gameObject.transform.position.y+0.01f+Lavarise.heatitup+MYspecialattack.blueheatrise+Alpyhuspecialattack.orangeattack,13.4f);  
+                }
+                else
+                gameObject.transform.position = new Vector3(139.2f,gameObject.transform.position.y+0.015f+Lavarise.heatitup+MYspecialattack.blueheatrise+Alpyhuspecialattack.orangeattack,13.4f);
+                }
             }
             else
             {
@@ -38,6 +56,31 @@ private void OnCollisionEnter(Collision collision)
         else
         {
             gameObject.transform.position = new Vector3(139.2f,-103.9f,13.4f);
+        }
+        if(Player.Ascents >= 7)
+        {
+            if(Player.audio == true)
+            {
+                if(spamprev == false)
+                {
+              myAudioSource = GetComponent<AudioSource>();
+            myAudioSource.Play();  
+            spamprev = true;
+                }
+            }
+        }
+        if(Deathrise.Charred == true)
+        {
+            spamprev = false;
+            myAudioSource = GetComponent<AudioSource>();
+            myAudioSource.Stop();  
+        }
+        myAudioSource = GetComponent<AudioSource>();
+        myAudioSource.volume = Player.volume;
+        if(Player.Eleven == true)
+        {
+            myAudioSource = GetComponent<AudioSource>();
+            myAudioSource.Stop(); 
         }
     }
 }

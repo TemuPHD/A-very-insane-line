@@ -27,11 +27,19 @@ public class Bane03explain : MonoBehaviour
             else{
             if(Player.choice3 == 0)
             {
-                GetComponent<TextMeshPro>().text = "Papyrus Special: Adds Blue bars that decend and are lethal if you are moving when they touch you";
+                GetComponent<TextMeshPro>().text = "Papyrus Special: Adds Blue bars that decend and are Lethal if you are moving when they touch you";
             }
             if(Player.choice3 == 1)
                 {
-                    GetComponent<TextMeshPro>().text = "Hotlands Special: Adds Orange bars that decend and are lethal if you are NOT moving when they touch you";
+                    GetComponent<TextMeshPro>().text = "Hotlands Special: Adds Orange bars that decend and are Lethal if you are NOT moving when they touch you";
+                }
+                if(Player.choice3 == 2)
+                {
+                    GetComponent<TextMeshPro>().text = "Flicker Bar: Adds a bar that decends. It will turn orange before becoming lethal";
+                }
+                if(Player.choice3 == 3)
+                {
+                 GetComponent<TextMeshPro>().text = "";   
                 }
             }
         }

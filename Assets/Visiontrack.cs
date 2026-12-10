@@ -13,6 +13,7 @@ public class Visiontrack : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(Player.Audioset == false){
         if(Deathrise.Charred == true)
         {
             gameObject.transform.position = new Vector3(525.37f,1.8f,-16.2f);
@@ -36,6 +37,11 @@ public class Visiontrack : MonoBehaviour
         {
             gameObject.transform.position = new Vector3(0f,1f,-10);
         }
+        }
+        }
+        else
+        {
+            gameObject.transform.position = new Vector3(-125.5f,3.3f,1.7f);
         }
     }
 }

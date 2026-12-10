@@ -13,7 +13,7 @@ public class Myspecialwarn : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(MYspecialattack.distancedown <= -36.51)
+        if(MYspecialattack.distancedown <= -38.51)
         {
             if(MYspecialattack.distancedown > -99)
             gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);

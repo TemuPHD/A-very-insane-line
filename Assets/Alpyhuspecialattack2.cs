@@ -22,7 +22,7 @@ public class Alpyhuspecialattack2 : MonoBehaviour
             {
                 if(Startlock == false)
                 {
-                    if(MYspecialattack.distancedown <= -38){
+                    if(MYspecialattack.distancedown <= -43){
                     gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);
                     Startlock = true;
                     }
@@ -35,7 +35,7 @@ public class Alpyhuspecialattack2 : MonoBehaviour
                     }
                     else
                     gameObject.transform.position = new Vector3(139.24f,distancedown-0.05f,13.33f);
-                    if(distancedown <= -44.51)
+                    if(distancedown <= -56.51)
                     {
                         gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);
                     }
@@ -59,7 +59,7 @@ public class Alpyhuspecialattack2 : MonoBehaviour
         {
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(Alpyhuspecialattack2.distancedown))
             {
-                Deathrise.Charred = true;
+                Alpyhuspecialattack.orangeattack = Alpyhuspecialattack.orangeattack+0.075f;
             }
         }
     }

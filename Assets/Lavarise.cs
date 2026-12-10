@@ -33,6 +33,34 @@ public class Lavarise : MonoBehaviour
                         Lavarise.heatitup = Lavarise.heatitup+0.01f;
                     }
                 }
+                if(Mathf.Round(Button.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button2.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button3.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button4.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button5.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button6.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
+                if(Mathf.Round(Button7.location) == Mathf.Round(location))
+                {
+                    location = Random.Range(-34,28);
+                }
             }
             else
             {

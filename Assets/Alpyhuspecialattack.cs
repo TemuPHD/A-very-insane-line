@@ -6,6 +6,7 @@ public class Alpyhuspecialattack : MonoBehaviour
 {
     private bool Startlock = false;
     public static float distancedown;
+    public static float orangeattack;
     // Start is called before the first frame update
     void Start()
     {
@@ -35,7 +36,7 @@ public class Alpyhuspecialattack : MonoBehaviour
                     }
                     else
                     gameObject.transform.position = new Vector3(139.24f,distancedown-0.1f,13.33f);
-                    if(distancedown <= -48.51)
+                    if(distancedown <= -50.51)
                     {
                         gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);
                     }
@@ -44,14 +45,14 @@ public class Alpyhuspecialattack : MonoBehaviour
             }
             else
             {
- 
+                orangeattack = 0;
                 Startlock = false;
                 gameObject.transform.position = new Vector3(999.37f,-99.85f,99.47f);
             }
         }
         else
         {
-
+            orangeattack = 0;
             Startlock = false;
             gameObject.transform.position = new Vector3(999.37f,-999.85f,99.47f);
         }
@@ -59,7 +60,7 @@ public class Alpyhuspecialattack : MonoBehaviour
         {
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(Alpyhuspecialattack.distancedown))
             {
-                Deathrise.Charred = true;
+                orangeattack = orangeattack+0.075f;
             }
         }
     }

@@ -19,12 +19,18 @@ public class Bane3 : MonoBehaviour
         }
         else
         {
+            if(Player.choice3 == 3)
+            {
+                gameObject.transform.position = new Vector3(-386.1f,13,-913.33f);
+            }
+            else{
             if(Player.ban3 == false){
                 gameObject.transform.position = new Vector3(386.1f,2,13.33f);
             }
             else
             {
                 gameObject.transform.position = new Vector3(-386.1f,13,-913.33f);
+            }
             }
             
         }

@@ -13,7 +13,7 @@ public class Hotlandwarn : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Alpyhuspecialattack.distancedown <= -40.51)
+        if(Alpyhuspecialattack.distancedown <= -42.51)
         {
             if(Alpyhuspecialattack.distancedown > -99)
             gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);

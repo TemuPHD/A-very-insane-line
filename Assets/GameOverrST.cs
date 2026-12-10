@@ -24,10 +24,14 @@ public class GameOverrST : MonoBehaviour
         else
         {
             if(musiclock == false){
+                if(Player.audio == true){
             myAudioSource = GetComponent<AudioSource>();
             myAudioSource.Play();
             musiclock = true;
+                }
             }
         }
+        myAudioSource = GetComponent<AudioSource>();
+        myAudioSource.volume = Player.volume;
     }
 }

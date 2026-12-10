@@ -8,6 +8,7 @@ public class MYspecialattack : MonoBehaviour
     private bool braodcastlock = false;
     public static bool broadcast = false;
     public static float distancedown;
+    public static float blueheatrise = 0;
     // Start is called before the first frame update
     void Start()
     {
@@ -42,7 +43,7 @@ public class MYspecialattack : MonoBehaviour
                             MYspecialattack.broadcast = true;
 
                     }
-                    if(distancedown <= -44.51)
+                    if(distancedown <= -46.51)
                     {
                         gameObject.transform.position = new Vector3(139.24f,25.8f,13.33f);
                     }
@@ -51,6 +52,7 @@ public class MYspecialattack : MonoBehaviour
             }
             else
             {
+                blueheatrise = 0;
                 MYspecialattack.broadcast = false;
                 braodcastlock = false;
                 Startlock = false;
@@ -59,6 +61,7 @@ public class MYspecialattack : MonoBehaviour
         }
         else
         {
+            blueheatrise = 0;
             MYspecialattack.broadcast = false;
             Startlock = false;
             gameObject.transform.position = new Vector3(999.37f,-99.85f,99.47f);
@@ -67,7 +70,7 @@ public class MYspecialattack : MonoBehaviour
         {
             if(Mathf.Round(Player.PlaYer) == Mathf.Round(MYspecialattack.distancedown))
             {
-                Deathrise.Charred = true;
+                blueheatrise = blueheatrise+0.075f;
             }
         }
     }

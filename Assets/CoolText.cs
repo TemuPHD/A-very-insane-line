@@ -22,13 +22,30 @@ public class CoolText : MonoBehaviour
                 {
                     if(Crank.rotateat >= Crank.rotateatgoal - 2)
                     {
+                        if(Player.Eleven == true)
+                        {
+                            GetComponent<TextMeshPro>().text = "      11  11  11"; 
+                        }
+                        else
                         GetComponent<TextMeshPro>().text = "CRANK IT UP"; 
                     }
-                    else
+                    else{
+                        if(Player.Eleven == true)
+                        {
+                            GetComponent<TextMeshPro>().text = "    11  11"; 
+                        }
+                        else
                     GetComponent<TextMeshPro>().text = "CRANK IT"; 
+                    }
                 }
-                else
+                else{
+                    if(Player.Eleven == true)
+                    {
+                        GetComponent<TextMeshPro>().text = "  11"; 
+                    }
+                    else
                 GetComponent<TextMeshPro>().text = "CRANK"; 
+                }
             }
             else
             {
