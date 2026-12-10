@@ -1,0 +1,1956 @@
+ScriptsOnlyBuild:
+  usedScripts:
+    Assembly-CSharp.dll:
+    - Alpyhuspecialattack
+    - Alpyhuspecialattack2
+    - Bane01explain
+    - Bane02explain
+    - Bane03explain
+    - Bane1
+    - Bane11
+    - Bane2
+    - Bane3
+    - Burningeyes
+    - Burningeyes2
+    - Burningeyes3
+    - Burningeyes4
+    - Burningeyes5
+    - Burningeyes6
+    - Burningeyes7
+    - Burnprime
+    - Burnprime2
+    - Burnprime3
+    - Burnprime4
+    - Burnprime5
+    - Burnprime6
+    - Burnprime7
+    - Burntileplace
+    - Burntileplace2
+    - Burntileplace3
+    - Burntileplace4
+    - Burntileplace5
+    - Burntileplace6
+    - Burntileplace7
+    - Button
+    - Button2
+    - Button3
+    - Button4
+    - Button5
+    - Button6
+    - Button7
+    - CinematicText
+    - Climbcount
+    - CoolText
+    - Crank
+    - Deathrise
+    - Flickerbar
+    - FlickerbarBURN
+    - FlickerbarPrime
+    - GameOverrST
+    - Gate
+    - Gate2
+    - Gate3
+    - Gate4
+    - Gate5
+    - Gate6
+    - Gate7
+    - Highscore
+    - Hotlandwarn
+    - Hotlandwarn2
+    - Icantturnitoff
+    - Icantturnitoff2
+    - Icantturnitoff3
+    - Icantturnitoff4
+    - Icantturnitoff5
+    - Icantturnitoff6
+    - Icantturnitoff7
+    - Jarvisactivatespeedgear
+    - Jarvisactivatespeedgear2
+    - Jarvisactivatespeedgear3
+    - Lavarise
+    - Lavarise2
+    - Lavarise3
+    - Lavarise4
+    - Lavarise5
+    - Lavarise6
+    - Lavarise7
+    - MYspecialattack
+    - Micheck
+    - MyOTHERspecialattack
+    - Myspecialwarn
+    - Myspecialwarn2
+    - Onelastburn
+    - Pathfall
+    - Player
+    - Stunted
+    - Swapgate
+    - Swapgate2
+    - Swapgate3
+    - SwapgateBside
+    - Tip
+    - Visiontrack
+    - bstopper
+    - bstopper2
+    - bstopper3
+    - bstopper4
+    - bstopper5
+    - bstopper6
+    - bstopper7
+    - distraction
+    - distraction2
+    - distraction3
+    - distraction4
+    - distraction5
+    - distraction6
+    - if11
+    - ifBoost
+    - ifButton
+    - ifFlicker
+    - ifLava
+    - ifburning
+    - ifhot
+    - ifpaps
+    - ifslick
+    - ifswap
+    - ifthanks
+    - negcrank
+    Unity.Rider.Editor.dll:
+    - Packages.Rider.Editor.UnitTesting.CallbackData
+    Unity.TextMeshPro:
+    - TMPro.TMP_FontAsset
+    - TMPro.TMP_Settings
+    - TMPro.TMP_SpriteAsset
+    - TMPro.TMP_StyleSheet
+    Unity.TextMeshPro.dll:
+    - TMPro.TMP_FontAsset
+    - TMPro.TMP_Settings
+    - TMPro.TMP_SpriteAsset
+    - TMPro.TMP_StyleSheet
+    - TMPro.TextMeshPro
+    UnityEditor.Graphs.dll:
+    - UnityEditor.Graphs.AnimationBlendTree.Graph
+    - UnityEditor.Graphs.AnimationBlendTree.GraphGUI
+    - UnityEditor.Graphs.AnimationStateMachine.Graph
+    - UnityEditor.Graphs.AnimationStateMachine.GraphGUI
+    - UnityEditor.Graphs.AnimatorControllerTool
+    UnityEditor.TestRunner.dll:
+    - UnityEditor.TestTools.TestRunner.Api.CallbacksHolder
+    - UnityEditor.TestTools.TestRunner.TestListCacheData
+    - UnityEditor.TestTools.TestRunner.TestRun.TestJobDataHolder
+  serializedClasses:
+    Unity.TextMeshPro:
+    - TMPro.FaceInfo_Legacy
+    - TMPro.FontAssetCreationSettings
+    - TMPro.KerningTable
+    - TMPro.TMP_Character
+    - TMPro.TMP_FontFeatureTable
+    - TMPro.TMP_FontWeightPair
+    - TMPro.TMP_GlyphAdjustmentRecord
+    - TMPro.TMP_GlyphPairAdjustmentRecord
+    - TMPro.TMP_GlyphValueRecord
+    - TMPro.TMP_Sprite
+    - TMPro.TMP_SpriteCharacter
+    - TMPro.TMP_SpriteGlyph
+    - TMPro.TMP_Style
+    - TMPro.VertexGradient
+    UnityEngine.CoreModule:
+    - UnityEngine.Events.PersistentCallGroup
+    UnityEngine.TextCoreFontEngineModule:
+    - UnityEngine.TextCore.FaceInfo
+    - UnityEngine.TextCore.Glyph
+    - UnityEngine.TextCore.GlyphMetrics
+    - UnityEngine.TextCore.GlyphRect
+    UnityEngine.UI:
+    - UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+  methodsToPreserve: []
+  sceneClasses:
+    Assets/Scenes/SampleScene.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 49
+      Script: {instanceID: 0}
+    - Class: 54
+      Script: {instanceID: 0}
+    - Class: 65
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 1642}
+    - Class: 114
+      Script: {instanceID: 1876}
+    - Class: 114
+      Script: {instanceID: 2014}
+    - Class: 114
+      Script: {instanceID: 2192}
+    - Class: 114
+      Script: {instanceID: 2266}
+    - Class: 114
+      Script: {instanceID: 2392}
+    - Class: 114
+      Script: {instanceID: 2496}
+    - Class: 114
+      Script: {instanceID: 2608}
+    - Class: 114
+      Script: {instanceID: 3102}
+    - Class: 114
+      Script: {instanceID: 3336}
+    - Class: 114
+      Script: {instanceID: 3430}
+    - Class: 114
+      Script: {instanceID: 3474}
+    - Class: 114
+      Script: {instanceID: 3614}
+    - Class: 114
+      Script: {instanceID: 3738}
+    - Class: 114
+      Script: {instanceID: 3744}
+    - Class: 114
+      Script: {instanceID: 3812}
+    - Class: 114
+      Script: {instanceID: 3832}
+    - Class: 114
+      Script: {instanceID: 3926}
+    - Class: 114
+      Script: {instanceID: 4114}
+    - Class: 114
+      Script: {instanceID: 4174}
+    - Class: 114
+      Script: {instanceID: 4208}
+    - Class: 114
+      Script: {instanceID: 4268}
+    - Class: 114
+      Script: {instanceID: 4324}
+    - Class: 114
+      Script: {instanceID: 4346}
+    - Class: 114
+      Script: {instanceID: 4408}
+    - Class: 114
+      Script: {instanceID: 4426}
+    - Class: 114
+      Script: {instanceID: 4438}
+    - Class: 114
+      Script: {instanceID: 4596}
+    - Class: 114
+      Script: {instanceID: 4636}
+    - Class: 114
+      Script: {instanceID: 4672}
+    - Class: 114
+      Script: {instanceID: 4720}
+    - Class: 114
+      Script: {instanceID: 4802}
+    - Class: 114
+      Script: {instanceID: 5244}
+    - Class: 114
+      Script: {instanceID: 5284}
+    - Class: 114
+      Script: {instanceID: 5362}
+    - Class: 114
+      Script: {instanceID: 5372}
+    - Class: 114
+      Script: {instanceID: 5406}
+    - Class: 114
+      Script: {instanceID: 5408}
+    - Class: 114
+      Script: {instanceID: 5424}
+    - Class: 114
+      Script: {instanceID: 5522}
+    - Class: 114
+      Script: {instanceID: 5578}
+    - Class: 114
+      Script: {instanceID: 5644}
+    - Class: 114
+      Script: {instanceID: 5670}
+    - Class: 114
+      Script: {instanceID: 5748}
+    - Class: 114
+      Script: {instanceID: 5878}
+    - Class: 114
+      Script: {instanceID: 5906}
+    - Class: 114
+      Script: {instanceID: 5986}
+    - Class: 114
+      Script: {instanceID: 6192}
+    - Class: 114
+      Script: {instanceID: 6322}
+    - Class: 114
+      Script: {instanceID: 6402}
+    - Class: 114
+      Script: {instanceID: 6630}
+    - Class: 114
+      Script: {instanceID: 6646}
+    - Class: 114
+      Script: {instanceID: 6756}
+    - Class: 114
+      Script: {instanceID: 6794}
+    - Class: 114
+      Script: {instanceID: 6882}
+    - Class: 114
+      Script: {instanceID: 6894}
+    - Class: 114
+      Script: {instanceID: 6924}
+    - Class: 114
+      Script: {instanceID: 7100}
+    - Class: 114
+      Script: {instanceID: 7288}
+    - Class: 114
+      Script: {instanceID: 7450}
+    - Class: 114
+      Script: {instanceID: 7588}
+    - Class: 114
+      Script: {instanceID: 7604}
+    - Class: 114
+      Script: {instanceID: 7802}
+    - Class: 114
+      Script: {instanceID: 7812}
+    - Class: 114
+      Script: {instanceID: 7910}
+    - Class: 114
+      Script: {instanceID: 7964}
+    - Class: 114
+      Script: {instanceID: 8002}
+    - Class: 114
+      Script: {instanceID: 8102}
+    - Class: 114
+      Script: {instanceID: 8190}
+    - Class: 114
+      Script: {instanceID: 8332}
+    - Class: 114
+      Script: {instanceID: 8380}
+    - Class: 114
+      Script: {instanceID: 8478}
+    - Class: 114
+      Script: {instanceID: 8528}
+    - Class: 114
+      Script: {instanceID: 8536}
+    - Class: 114
+      Script: {instanceID: 8552}
+    - Class: 114
+      Script: {instanceID: 8704}
+    - Class: 114
+      Script: {instanceID: 8726}
+    - Class: 114
+      Script: {instanceID: 8758}
+    - Class: 114
+      Script: {instanceID: 31286}
+    - Class: 114
+      Script: {instanceID: 32318}
+    - Class: 114
+      Script: {instanceID: 32326}
+    - Class: 114
+      Script: {instanceID: 32334}
+    - Class: 114
+      Script: {instanceID: 32342}
+    - Class: 114
+      Script: {instanceID: 32350}
+    - Class: 114
+      Script: {instanceID: 32358}
+    - Class: 114
+      Script: {instanceID: 41150}
+    - Class: 114
+      Script: {instanceID: 46750}
+    - Class: 114
+      Script: {instanceID: 46758}
+    - Class: 114
+      Script: {instanceID: 50138}
+    - Class: 114
+      Script: {instanceID: 55870}
+    - Class: 114
+      Script: {instanceID: 58180}
+    - Class: 114
+      Script: {instanceID: 58190}
+    - Class: 114
+      Script: {instanceID: 58216}
+    - Class: 114
+      Script: {instanceID: 58234}
+    - Class: 114
+      Script: {instanceID: 58242}
+    - Class: 114
+      Script: {instanceID: 114696}
+    - Class: 114
+      Script: {instanceID: 144010}
+    - Class: 114
+      Script: {instanceID: 144020}
+    - Class: 114
+      Script: {instanceID: 147864}
+    - Class: 114
+      Script: {instanceID: 147872}
+    - Class: 114
+      Script: {instanceID: 147878}
+    - Class: 114
+      Script: {instanceID: 147884}
+    - Class: 114
+      Script: {instanceID: 147890}
+    - Class: 114
+      Script: {instanceID: 147898}
+    - Class: 114
+      Script: {instanceID: 147906}
+    - Class: 114
+      Script: {instanceID: 147914}
+    - Class: 114
+      Script: {instanceID: 147922}
+    - Class: 114
+      Script: {instanceID: 147930}
+    - Class: 114
+      Script: {instanceID: 147938}
+    - Class: 114
+      Script: {instanceID: 157582}
+    - Class: 114
+      Script: {instanceID: 174706}
+    - Class: 114
+      Script: {instanceID: 180424}
+    - Class: 114
+      Script: {instanceID: 183332}
+    - Class: 114
+      Script: {instanceID: 183338}
+    - Class: 114
+      Script: {instanceID: 183342}
+    - Class: 114
+      Script: {instanceID: 183346}
+    - Class: 114
+      Script: {instanceID: 183350}
+    - Class: 114
+      Script: {instanceID: 183358}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 135
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+  scriptHashData:
+  - hash:
+      serializedVersion: 2
+      Hash: 55060a7bf226ac385ce19ebd450f199f
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UIElements
+    className: PanelRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: dd9dda1dfd39e605c49e72003342ef5d
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Image
+  - hash:
+      serializedVersion: 2
+      Hash: 609b4874f3217dc1ff96a5c62f388dfd
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace
+  - hash:
+      serializedVersion: 2
+      Hash: f45600bcc886206dd55a3208474aad61
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnScrollbarValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: a3901985eb076c1c9b7562fca82ca3e0
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 8dff8e9853297d341afa0c11f9091b59
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: LayoutElement
+  - hash:
+      serializedVersion: 2
+      Hash: 00bbd9db8634496d079d17711b2ff7c4
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Selectable
+  - hash:
+      serializedVersion: 2
+      Hash: 8703b6ae2b0eefd9dafbc44d8d333fb1
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Shadow
+  - hash:
+      serializedVersion: 2
+      Hash: f778e23b6ff26b8de4721be0eb1fa240
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCollisionStayMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 51743f579c1d60a63527d9d4adc6185c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate7
+  - hash:
+      serializedVersion: 2
+      Hash: f854af586011dd194574f89546642e29
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseExitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 04e4aa8fe8a330473deb2f4585105141
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes2
+  - hash:
+      serializedVersion: 2
+      Hash: 8b8adce977e35798b1144ddb107b7fc8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane2
+  - hash:
+      serializedVersion: 2
+      Hash: b12640dfdb5966813e9dd838893e6c4a
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTriggerEnterMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 0c6de72eaf8c1070da824268c4bfad9d
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_StyleSheet
+  - hash:
+      serializedVersion: 2
+      Hash: ad49e20f31ed572e586aa8bbaafb591b
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnDropMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 1bc6ff8d02d2d68019aa6a028f8d409d
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnPointerUpMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 7e93247d600e115dac0cdd880de94e99
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestTools.TestRunner
+    className: PlaymodeTestsController
+  - hash:
+      serializedVersion: 2
+      Hash: 83cfda82082c233d96cc677c19f57e07
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnJointBreakMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: cad0ec5b15f74061789b73a3733b28a1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace7
+  - hash:
+      serializedVersion: 2
+      Hash: 1ab136900c0edaeeb49424c852595030
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: RawImage
+  - hash:
+      serializedVersion: 2
+      Hash: 23a7a215c97dc1ac671a4c79af364cfe
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate
+  - hash:
+      serializedVersion: 2
+      Hash: c3f94e1ec43fd3e7d9cc1d9505e196ed
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime3
+  - hash:
+      serializedVersion: 2
+      Hash: 1321993db8249e1e05e1e0492b2bbdc3
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnBecameVisibleMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: e987953190eb4c12cf19df790566dc2c
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: EventSystem
+  - hash:
+      serializedVersion: 2
+      Hash: 52db48e3be0a2b4f8b06f918fd1ebfbc
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_Dropdown
+  - hash:
+      serializedVersion: 2
+      Hash: f295412bc00b58b9095a71e9764cc886
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AudioTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 04b6685b6f724c0d6024e6b6f96c8202
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: TimelineAsset
+  - hash:
+      serializedVersion: 2
+      Hash: ada873da50974d1e7ce247ffb296b0f3
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCollisionEnterMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 7e12302f66e3c8ed5bcfea4ce65fccea
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: fce9b835d1e8b08e7ecea8da19f21986
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: CoroutineRunner
+  - hash:
+      serializedVersion: 2
+      Hash: 6ddf94363c6ce4b02d9fdd51290cb0f9
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestRunner.Utils
+    className: TestRunCallbackListener
+  - hash:
+      serializedVersion: 2
+      Hash: 5a4aa2850fe11587f47e34c270c7fd22
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: GraphicRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: 3b5263a98bcc71d9a9d1d78a31b34ced
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SelectionCaret
+  - hash:
+      serializedVersion: 2
+      Hash: 28fd3d045acc780719a17f02073eb448
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: InputField
+  - hash:
+      serializedVersion: 2
+      Hash: 8e6dc3d79712ca4934f6d50c80f010b1
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SpriteAnimator
+  - hash:
+      serializedVersion: 2
+      Hash: 6d394de691f6d0187f61c08889353d0e
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnButtonClickMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: e23d2210701e34e6850023cabe554c1f
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnInputFieldEndEditMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: bf40c7a9dc15bc219687c9838aa9b41f
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestTools.TestRunner.Callbacks
+    className: TestResultRendererCallback
+  - hash:
+      serializedVersion: 2
+      Hash: b4bbd89421e1c2b683050872f84d2caf
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane01explain
+  - hash:
+      serializedVersion: 2
+      Hash: b98001682cba83786775c9e415b89a61
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnDropdownValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: a1ac4c50e55874de16eee3db71aa9784
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: ToggleGroup
+  - hash:
+      serializedVersion: 2
+      Hash: 915204dac8acad99f076d6e72ada0a0f
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Button
+  - hash:
+      serializedVersion: 2
+      Hash: 7cd7a807f659b926d6d8d37e3573229e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes4
+  - hash:
+      serializedVersion: 2
+      Hash: d90629714fa6b0145fcaffc87f5c6559
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnInputFieldValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: bb8d968ef4474e71aaad4a4dce279f90
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseDownMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 83a747966f54a3bfc3281de0baaf55be
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button4
+  - hash:
+      serializedVersion: 2
+      Hash: b6307dfc54cca9ba44f47185c578b0ce
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseDragMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: d7c8092511063e0dae8106bfc8ed63dd
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnScrollMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 715f7928b39881049ce8c46350cb8681
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTransformParentChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 6f400b4728bc701a70d877a2c52fb5eb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button5
+  - hash:
+      serializedVersion: 2
+      Hash: d41ab9b5ea92474f9c0a6937a0607ce1
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: ContentSizeFitter
+  - hash:
+      serializedVersion: 2
+      Hash: c6369b4cc3be620d6c9300e920bc3d52
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: VariablesAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 7bdff9e91edfd9600f92a185def7e34a
+    assemblyName: Unity.VisualScripting.Flow
+    namespaceName: Unity.VisualScripting
+    className: ScriptMachine
+  - hash:
+      serializedVersion: 2
+      Hash: 43ebd945b04bced376c791411cf5a289
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnSelectMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 51995b4a0a467ed1371e2b7b998af905
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate4
+  - hash:
+      serializedVersion: 2
+      Hash: 5b8b7230ad968399f6726aa1269dcdcb
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestTools.TestRunner.Callbacks
+    className: PlayerQuitHandler
+  - hash:
+      serializedVersion: 2
+      Hash: cf32d98954e63b8e30e9334b152e9b8e
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: BaseInput
+  - hash:
+      serializedVersion: 2
+      Hash: b99c013ac15e3b280220b3a39c49dff3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Myspecialwarn2
+  - hash:
+      serializedVersion: 2
+      Hash: 72ab42342fdc779ad8e7c0375cc1a774
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button2
+  - hash:
+      serializedVersion: 2
+      Hash: e6f8333cc8a800e2866870a5ef7efc35
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnControllerColliderHitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 960935b102b3064f4b924de16426e340
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TextMeshPro
+  - hash:
+      serializedVersion: 2
+      Hash: b2d2a01a2a85d9ed12e80cb33a9a6044
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AnimationTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 9ff75fb36078d78d617671dd689e8883
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane02explain
+  - hash:
+      serializedVersion: 2
+      Hash: 6217b1287eca7eed313cf0b864249a30
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCollisionExit2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 9e02d8f35bbcd5e0e909ce92cebb11be
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise3
+  - hash:
+      serializedVersion: 2
+      Hash: 0a3f328f3ea906bbbcf794f4c27ee59d
+    assemblyName: Unity.VisualScripting.Flow
+    namespaceName: Unity.VisualScripting
+    className: ScriptGraphAsset
+  - hash:
+      serializedVersion: 2
+      Hash: fb79e95da8891fc7ac6c36ca6967af23
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ActivationTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 552dca338f20933ce362ebbe559a6aa6
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnPointerExitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 13fe49bfd29d83b19968f0c597615544
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff7
+  - hash:
+      serializedVersion: 2
+      Hash: b747f5d40674055dd70e18552f1b0447
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Mask
+  - hash:
+      serializedVersion: 2
+      Hash: 67bf68cafa242f23b96b344c93b2843f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise6
+  - hash:
+      serializedVersion: 2
+      Hash: f8b5c99adfae1f9ef221b1fe016aa35d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff3
+  - hash:
+      serializedVersion: 2
+      Hash: 78cca0627dbd5fd97187092e365ecb01
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes
+  - hash:
+      serializedVersion: 2
+      Hash: 4718916586b3818eb69bf65df61f0f3a
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCollisionStay2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 185e7bacfbbc5defefa609c70f7ff4ce
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_ColorGradient
+  - hash:
+      serializedVersion: 2
+      Hash: 6fde26c2c68337802768e30d8479d9a9
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace2
+  - hash:
+      serializedVersion: 2
+      Hash: 682dfc653b22feea53b38adb3bc66414
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalReceiver
+  - hash:
+      serializedVersion: 2
+      Hash: a1501aecea05dc9b4b7d629e8e599d13
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes3
+  - hash:
+      serializedVersion: 2
+      Hash: c78ed13f6b5a632d70d4f73f56ad81f2
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: VariablesSaver
+  - hash:
+      serializedVersion: 2
+      Hash: 7053e305cdc1eb560f4c3be49d3b5136
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: PhysicsRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: 042785b832afb73fd0585521aa7baf43
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ControlPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 54e2e73097bcf94a40157c5425027110
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime6
+  - hash:
+      serializedVersion: 2
+      Hash: 1a680d9a08de79b0d2c779e78c9843b4
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: RectMask2D
+  - hash:
+      serializedVersion: 2
+      Hash: 7d4daa1d3c2dcc9cc80efcadbd038c84
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Hotlandwarn2
+  - hash:
+      serializedVersion: 2
+      Hash: c933b590b3badb5918fa01e73cd5cc0c
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_Settings
+  - hash:
+      serializedVersion: 2
+      Hash: ca7965796a6fc0e5baad4cb19f5b5ded
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnJointBreak2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 9ebc0a3016506a0cbb7e0306dfcb9497
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: DictionaryAsset
+  - hash:
+      serializedVersion: 2
+      Hash: b4330bbc6a5df0ee357f91a2df8a6790
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace3
+  - hash:
+      serializedVersion: 2
+      Hash: e7e95903ca66d58e1a7cbd71f824e16d
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SubMeshUI
+  - hash:
+      serializedVersion: 2
+      Hash: c941129c73c6b93ede0135a718708ca8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button
+  - hash:
+      serializedVersion: 2
+      Hash: a1bd36d0ad30bbccb2340f37ad5d5679
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Player
+  - hash:
+      serializedVersion: 2
+      Hash: 9078325c2a6f6a2d9612ade897511860
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SpriteAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 96e7bcfd2d072992dab64ac44058b930
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCancelMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 3988c8a42db58f1a924a5c418032e00f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CoolText
+  - hash:
+      serializedVersion: 2
+      Hash: 7e9cad7f71f9cc52f699bbd2d2a75734
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnPointerClickMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 0b63f6d3335e11939ce8790b904c8691
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ActivationPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: e402a382f213255c22bda9254dd831b3
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: SceneVariables
+  - hash:
+      serializedVersion: 2
+      Hash: e88d71ef93aba4e7faf243430f6a10ce
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: MacroScriptableObject
+  - hash:
+      serializedVersion: 2
+      Hash: 8dc40a01667ca02b3354a4e7a61be082
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: GridLayoutGroup
+  - hash:
+      serializedVersion: 2
+      Hash: f2098fcd8ee983a05ec192f63904298f
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnEndDragMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: db9b308769d19e1f9e161df0392c23ca
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTransformChildrenChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 6e706a39548b1177847c234ccfff809e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate6
+  - hash:
+      serializedVersion: 2
+      Hash: 6d94138b60a9299798dda96c1ee6725f
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnBeginDragMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 51b80d3734ea86b38e3101db98029e15
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AnimationPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: cd034641795e5cfe8ca019a6e9252d7d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace5
+  - hash:
+      serializedVersion: 2
+      Hash: 47ee34eb8b6021efa0289dbbb17a5a85
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_InputField
+  - hash:
+      serializedVersion: 2
+      Hash: ec6cf673540b2d4e42c612611eeafe4d
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTriggerStayMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 24dcc114707752ffb835d18f9b1b7daf
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button7
+  - hash:
+      serializedVersion: 2
+      Hash: 714804f688c2d88ca5249838af62077e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: GameOverrST
+  - hash:
+      serializedVersion: 2
+      Hash: 10c17b309bdca62b4d7fbaf113ed4ca0
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Toggle
+  - hash:
+      serializedVersion: 2
+      Hash: 85501a036ae99b7b4f9e5200cc7c1eeb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace4
+  - hash:
+      serializedVersion: 2
+      Hash: 2aafd08528bd2011eebdc89698ceb809
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button6
+  - hash:
+      serializedVersion: 2
+      Hash: b8ef3a6d92f99bacc9bcbdf4566a734d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Highscore
+  - hash:
+      serializedVersion: 2
+      Hash: 522f6865b4ec12522e602206785309f8
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: GlobalMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 53e329840e6d03aebec76623c3b054db
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Slider
+  - hash:
+      serializedVersion: 2
+      Hash: 33f160a5c07e580c29aba2bd1e4db811
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: HorizontalLayoutGroup
+  - hash:
+      serializedVersion: 2
+      Hash: 191cd500c627cd6682ef6f70b8e47f2c
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCollisionEnter2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 0c0b64d103fe555d830e8ca206abd12a
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTriggerExitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 17f82e3e7d8f8b07a270a4aad9bfe79d
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_FontAsset
+  - hash:
+      serializedVersion: 2
+      Hash: a1a50a9026b2bce9da55404c7345ef4d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise7
+  - hash:
+      serializedVersion: 2
+      Hash: 1860b55b82a1ca81a84db24fd58930c1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate5
+  - hash:
+      serializedVersion: 2
+      Hash: ad4442a01454ff50415e49b5a8a7baa7
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Alpyhuspecialattack
+  - hash:
+      serializedVersion: 2
+      Hash: d82086405f46de14829f6b4bcbdd8fc9
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnBecameInvisibleMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 5874b789cd9832847c61ebfa803213af
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UIElements
+    className: PanelEventHandler
+  - hash:
+      serializedVersion: 2
+      Hash: 9dd54ce33440072d6692a67e0c384ad1
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: GroupTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 0ec018bf8050509d6ac9e2a995316152
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime7
+  - hash:
+      serializedVersion: 2
+      Hash: bf0842d88681628b29beb00b5e2ab785
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnDeselectMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: b5007673bbbdb9d12597a1d8201370f5
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Text
+  - hash:
+      serializedVersion: 2
+      Hash: 3d9e97c48139a78411e0ce600ea2f3a2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime
+  - hash:
+      serializedVersion: 2
+      Hash: bd00e3d824feb2868991eaccd3a9504c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MyOTHERspecialattack
+  - hash:
+      serializedVersion: 2
+      Hash: 1ce63d97d1ca25cba2d91d5f32fd5f79
+    assemblyName: Unity.VisualScripting.State
+    namespaceName: Unity.VisualScripting
+    className: StateGraphAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 7740ab12aa04e3a033aef3550da603d1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff
+  - hash:
+      serializedVersion: 2
+      Hash: 540882762544409cc4530e60db00e951
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: CanvasScaler
+  - hash:
+      serializedVersion: 2
+      Hash: f2f82e1fc812b0b2827547dfa9f8ac2d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane1
+  - hash:
+      serializedVersion: 2
+      Hash: ef38c1407dba8c1f5d69f5db61a694fe
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: AnimatorMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 33656f83bb0079184b2206a69690ec46
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: AspectRatioFitter
+  - hash:
+      serializedVersion: 2
+      Hash: 9637dcdf3068a91dfe653e61bb82f13d
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TextMeshProUGUI
+  - hash:
+      serializedVersion: 2
+      Hash: 06f0f1ebda49a528da784fa92a9f16c7
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MYspecialattack
+  - hash:
+      serializedVersion: 2
+      Hash: 3b9d8c162b4705714c2513f9b0200741
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff5
+  - hash:
+      serializedVersion: 2
+      Hash: da5a949a0bbd2ff91bc51c5805c2c41f
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseUpAsButtonMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 06ca2156eebff6692b98e043043795fd
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane03explain
+  - hash:
+      serializedVersion: 2
+      Hash: a486f12750dc4843881ca67d8ebdc7a8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Tip
+  - hash:
+      serializedVersion: 2
+      Hash: 4f353524ce6564e40764f1ea080b2d85
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTriggerStay2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 9104447b683bf70406fa01f12ecb564a
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: StandaloneInputModule
+  - hash:
+      serializedVersion: 2
+      Hash: a90f6a00b23520788be7d89ee3b0773d
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Scrollbar
+  - hash:
+      serializedVersion: 2
+      Hash: 13f262cc0741566a7ab72682984bc3e1
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_SubMesh
+  - hash:
+      serializedVersion: 2
+      Hash: febcfbf0a0d85e37808a3740e3c2c6fa
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: MarkerTrack
+  - hash:
+      serializedVersion: 2
+      Hash: e5196e551ae96ad0dd520cb982147410
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane3
+  - hash:
+      serializedVersion: 2
+      Hash: 672716ae97f6ddb615fa5ac3ec9da349
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestTools
+    className: BeforeAfterTestCommandState
+  - hash:
+      serializedVersion: 2
+      Hash: 6f5ad7ade7a1992231749c3c3c9e4ca7
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise2
+  - hash:
+      serializedVersion: 2
+      Hash: ee8a4123a263a0647fe288f3b45d6802
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burntileplace6
+  - hash:
+      serializedVersion: 2
+      Hash: 743e6790ef53f005133e7b82422e1b6b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Visiontrack
+  - hash:
+      serializedVersion: 2
+      Hash: 8bbce9932f67ad8e7f4eefec87800f94
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TextContainer
+  - hash:
+      serializedVersion: 2
+      Hash: ce484d4c88fcf98b96650e7c03e083a1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Deathrise
+  - hash:
+      serializedVersion: 2
+      Hash: f669be52680c88846b2093fd41d1e06e
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnDragMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 20a120e55ad3ab65556328d5fd8309dd
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Outline
+  - hash:
+      serializedVersion: 2
+      Hash: 916fcfa7a2f0b8a20954e570106bb849
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Button3
+  - hash:
+      serializedVersion: 2
+      Hash: 17142b03663387290480c82303274c02
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnPointerEnterMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: f2305da2400dfe6f069770a1a63f0f7c
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: PlayableTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 4878e735441f4041539853759559c86f
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: VerticalLayoutGroup
+  - hash:
+      serializedVersion: 2
+      Hash: c4b85a67513b4f0cf7b5fb2d5ded04b0
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnCollisionExitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: d2ecd94550edf1b56aff07b1f4e41c57
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTriggerEnter2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 221c13b37267fcc554ecf050a2543948
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Climbcount
+  - hash:
+      serializedVersion: 2
+      Hash: 7bb32d6e4c7614a97d9723ce7e26588c
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: BasicPlayableBehaviour
+  - hash:
+      serializedVersion: 2
+      Hash: e8d390bd9ecacc453a7500b90d0c0292
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: Physics2DRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: 19824dd35debb3fff0983df49f8359ab
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestTools.TestRunner.Callbacks
+    className: PlayModeRunnerCallback
+  - hash:
+      serializedVersion: 2
+      Hash: afb7b65d28d5a7423e69a1b076be0064
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: PositionAsUV1
+  - hash:
+      serializedVersion: 2
+      Hash: 6a0b5b415c00f783202fd1ae2d556cb2
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: AudioPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: b14e186823458f549289789cccbb77ce
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnPointerDownMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: ecd47fa280c9598a931d22fe4320f20e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime2
+  - hash:
+      serializedVersion: 2
+      Hash: ee34255e3e86289bde9bad5e07b84cbc
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnScrollRectValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 830c3b545f6e6ee60a4cebab90516f2c
+    assemblyName: UnityEngine.TestRunner
+    namespaceName: UnityEngine.TestTools.TestRunner.Callbacks
+    className: RemoteTestResultSender
+  - hash:
+      serializedVersion: 2
+      Hash: d0cdd713f9bf4e6a625d9e7804deca42
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: EventTrigger
+  - hash:
+      serializedVersion: 2
+      Hash: a89b0448af4e1cd103a77f9fec0a961f
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnSubmitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 5ebc58ec194dd44630b25fcc270ad4af
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Dropdown
+  - hash:
+      serializedVersion: 2
+      Hash: 32084ec552ed7fba4b74c3c150ff877b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Hotlandwarn
+  - hash:
+      serializedVersion: 2
+      Hash: b461a13a89e56157c416f9c1320a5168
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes7
+  - hash:
+      serializedVersion: 2
+      Hash: 4728e3d21cc2a12e391e71ec9b7eed0b
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 67272c9c30c50b68ef1ce72ac0191c57
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMoveMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: ea7766b9f9cccef546cb0dcfba01c58a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff6
+  - hash:
+      serializedVersion: 2
+      Hash: 1fa2f8e68a00d0aab2d9d4bf66014b47
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate3
+  - hash:
+      serializedVersion: 2
+      Hash: d0392b7f3f52d5af537ade186b4f51f1
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ControlTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 005784ed298534ecdad1647298e4aeac
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Myspecialwarn
+  - hash:
+      serializedVersion: 2
+      Hash: d5cd7f207e91ca8336c65a577a6fb2a0
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: ScrollRect
+  - hash:
+      serializedVersion: 2
+      Hash: 69f8a8f9ab647d537d9e180e7119a5d1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime5
+  - hash:
+      serializedVersion: 2
+      Hash: 42ec4fc80c872c258e486d1ad2305b15
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes6
+  - hash:
+      serializedVersion: 2
+      Hash: 7720bfd9e9e01013a2d2cabb760eddb2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: negcrank
+  - hash:
+      serializedVersion: 2
+      Hash: 9a174471d4db2c0c6d3ac47d2f818db1
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnParticleCollisionMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: b133c8618fe702a538e97a8cecd9a419
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Gate2
+  - hash:
+      serializedVersion: 2
+      Hash: 0f5a086d4d028363983ba6ca30a01397
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseOverMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 2c583ad0ac85d03e8700dd05fdcb46cb
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: Variables
+  - hash:
+      serializedVersion: 2
+      Hash: b30c8635462e66ac20f4241106119f77
+    assemblyName: Unity.VisualScripting.State
+    namespaceName: Unity.VisualScripting
+    className: StateMachine
+  - hash:
+      serializedVersion: 2
+      Hash: 4210e413a8a815e9a16ddfe49f8d2a99
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Crank
+  - hash:
+      serializedVersion: 2
+      Hash: 568292fb7ea6c4f7a667e5ff76bc7e85
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseUpMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 1553f209ae0b2d5d3a35685fca55f9c3
+    assemblyName: Unity.TextMeshPro
+    namespaceName: TMPro
+    className: TMP_ScrollbarEventHandler
+  - hash:
+      serializedVersion: 2
+      Hash: 2209e9d3f608c27380bc29fd03196ac1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise5
+  - hash:
+      serializedVersion: 2
+      Hash: 22ef4cf8e8e0255f7f3cb6e75635576a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burningeyes5
+  - hash:
+      serializedVersion: 2
+      Hash: b9beaa471a7ba917dde10edbe15f66de
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise4
+  - hash:
+      serializedVersion: 2
+      Hash: c274ff6a570e88c4dc0e6b83941f587e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Burnprime4
+  - hash:
+      serializedVersion: 2
+      Hash: 6389c4bdfba61ccdb399470af10d2dce
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Alpyhuspecialattack2
+  - hash:
+      serializedVersion: 2
+      Hash: ff76cf6cf52b4db7b95af6ffadca9288
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: SignalEmitter
+  - hash:
+      serializedVersion: 2
+      Hash: 02a47340661d2ea7c6d30e292cfef403
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnToggleValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 8bf800a764665b085fe469e8aea7f167
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnMouseEnterMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 4fcf0bb4aff1d14a1dfcdedc4b07bd05
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.EventSystems
+    className: TouchInputModule
+  - hash:
+      serializedVersion: 2
+      Hash: 9710fbbd252d63e2ef847b7ab3a11d0f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Lavarise
+  - hash:
+      serializedVersion: 2
+      Hash: a9c8a040814826870ec9ae6a0e131be3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff4
+  - hash:
+      serializedVersion: 2
+      Hash: 65842424952d174d513caa70a4e6836b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Icantturnitoff2
+  - hash:
+      serializedVersion: 2
+      Hash: 00eef92bf387da2c9009267123d9d674
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnTriggerExit2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 8b15e35eb98fc258ec2e839df7c3c9b0
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnSliderValueChangedMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 088245bc505bb1c4ce1a08bfeb8985a5
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper
+  - hash:
+      serializedVersion: 2
+      Hash: c82a28d78006b73a6c886e6e3a5660fb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper2
+  - hash:
+      serializedVersion: 2
+      Hash: 56f2550ffe544ba0f4565be5094a9990
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper3
+  - hash:
+      serializedVersion: 2
+      Hash: 5539e2081305b52cdfde78607248b7ce
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper4
+  - hash:
+      serializedVersion: 2
+      Hash: cd77d2cb19d46232ae544c8e0a35a6cf
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper5
+  - hash:
+      serializedVersion: 2
+      Hash: f5ad64210562a7f655f0d0c4bd4f0514
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper6
+  - hash:
+      serializedVersion: 2
+      Hash: 4aae7eee81f673c1f5524001bbc99aaa
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: bstopper7
+  - hash:
+      serializedVersion: 2
+      Hash: b06f29184715a5d21961c54c82f5944f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Jarvisactivatespeedgear
+  - hash:
+      serializedVersion: 2
+      Hash: 19cb50a8018ded75d5c6a0a300e16140
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Jarvisactivatespeedgear2
+  - hash:
+      serializedVersion: 2
+      Hash: 8149d2ddee261e3b68128f9b080b958f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Jarvisactivatespeedgear3
+  - hash:
+      serializedVersion: 2
+      Hash: 354ec42add0169cabe36fa3e07021a2e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Swapgate
+  - hash:
+      serializedVersion: 2
+      Hash: c6fc8ee50b3da798ad28d81a719c58dc
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: SwapgateBside
+  - hash:
+      serializedVersion: 2
+      Hash: 92002154c24d5dd28258ccfb5f3b7a42
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Swapgate2
+  - hash:
+      serializedVersion: 2
+      Hash: 69791b2cb2b8d36bcc7a20cc73442b5b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Swapgate3
+  - hash:
+      serializedVersion: 2
+      Hash: e434f39e9aa3e6e6a9201c6c1d56cdc2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Flickerbar
+  - hash:
+      serializedVersion: 2
+      Hash: 338f3716ec7e6be3b2346658f61af04a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: FlickerbarPrime
+  - hash:
+      serializedVersion: 2
+      Hash: 92b69be6912cbe0028c5814867f2aa5a
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: FlickerbarBURN
+  - hash:
+      serializedVersion: 2
+      Hash: f74014099fdfd68231d5f54fbe04abb1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Micheck
+  - hash:
+      serializedVersion: 2
+      Hash: 2aaa25d3c6c7ba570e159149b2536e6e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Bane11
+  - hash:
+      serializedVersion: 2
+      Hash: 7698225424e8142d9c15cc69f9cea82d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Pathfall
+  - hash:
+      serializedVersion: 2
+      Hash: 85bbae577f5400f1cb4afb18121687c8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifburning
+  - hash:
+      serializedVersion: 2
+      Hash: ef8a2ffda082212af9d07f5030841f1e
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifslick
+  - hash:
+      serializedVersion: 2
+      Hash: 91f57d744a711d256e3cfb2609b25045
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifBoost
+  - hash:
+      serializedVersion: 2
+      Hash: 84db626f74b694028b23f8e6fb42d696
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifButton
+  - hash:
+      serializedVersion: 2
+      Hash: 71d2a19fc8f01e9616cdf204cd21fd24
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifLava
+  - hash:
+      serializedVersion: 2
+      Hash: 55d63011e264866afc915dcab66d0113
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifswap
+  - hash:
+      serializedVersion: 2
+      Hash: 54a1085efc28344f0f0a1353724b812d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifpaps
+  - hash:
+      serializedVersion: 2
+      Hash: 8d32a0ccc94fb08f78f7ec88060c5caa
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifhot
+  - hash:
+      serializedVersion: 2
+      Hash: a4dc97494258205766203bae5711b2f4
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifFlicker
+  - hash:
+      serializedVersion: 2
+      Hash: 0429719a57bd251b1e4e03d9c45bf3a1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: if11
+  - hash:
+      serializedVersion: 2
+      Hash: 2f89b47771bcd958a129c5e20feaef0d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ifthanks
+  - hash:
+      serializedVersion: 2
+      Hash: 3e24fe1191ddb17f7738713bf391f559
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CinematicText
+  - hash:
+      serializedVersion: 2
+      Hash: 29b46d3389b59a567aad273a24182af0
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Onelastburn
+  - hash:
+      serializedVersion: 2
+      Hash: df284f39916c3610c693688593eb1de1
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Stunted
+  - hash:
+      serializedVersion: 2
+      Hash: 47409122db949ba691bcbdf3af774512
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: distraction
+  - hash:
+      serializedVersion: 2
+      Hash: 2e10e74702f2e2ecc6fc0c6d5bd23b16
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: distraction2
+  - hash:
+      serializedVersion: 2
+      Hash: 488e63d983b8ca27e205465c48020b36
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: distraction3
+  - hash:
+      serializedVersion: 2
+      Hash: 6b55365000b87106fff3bb2e4857c503
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: distraction4
+  - hash:
+      serializedVersion: 2
+      Hash: dee8aed3809f00060226a73f4558a05d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: distraction5
+  - hash:
+      serializedVersion: 2
+      Hash: b005f4e419b6e08efa9db62796160a88
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: distraction6
+  platform: 19
+  scenePathNames:
+  - Assets/Scenes/SampleScene.unity
+  playerPath: C:/Users/Khalid/Downloads/11DegreeBurnJamBuild/A very insane line.exe
