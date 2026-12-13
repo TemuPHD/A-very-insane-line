@@ -34,5 +34,10 @@ public class Onelastburn : MonoBehaviour
         }
         myAudioSource = GetComponent<AudioSource>();
         myAudioSource.volume = Player.volume;
+        if(Deathrise.Charred == true)
+        {
+            myAudioSource = GetComponent<AudioSource>();
+            myAudioSource.Stop();
+        }
     }
 }

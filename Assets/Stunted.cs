@@ -7,6 +7,8 @@ public class Stunted : MonoBehaviour
     AudioSource myAudioSource;
     private bool stunted = false;
     private bool audiolock = false;
+    private bool shake = false;
+    public static bool shakup = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -77,6 +79,7 @@ public class Stunted : MonoBehaviour
             if(Gate7.Stun == false)
         {
             stunted = false;
+            shake = false;
         } 
         }
         }
@@ -89,7 +92,26 @@ public class Stunted : MonoBehaviour
         }
         if(stunted == true)
         {
-            gameObject.transform.position = new Vector3(139.37f,Player.PlaYer,12.47f);
+            if(shake == false){
+            gameObject.transform.position = new Vector3(139.37f,gameObject.transform.position.y,12.47f);
+            shake = true;
+            }
+            if(shakup == false)
+            {
+                gameObject.transform.position = new Vector3(139.37f,gameObject.transform.position.y-0.005f,12.47f);
+                if(gameObject.transform.position.y <= Player.PlaYer - 0.065)
+                {
+                    shakup = true;
+                }
+            }
+            else
+            {
+                gameObject.transform.position = new Vector3(139.37f,Player.PlaYer+0.005f,-912.47f);
+                if(gameObject.transform.position.y <= Player.PlaYer + 0.065)
+                {
+                    shakup = false;
+                }
+            }
             if(audiolock == false)
             {
                 myAudioSource = GetComponent<AudioSource>();

@@ -30,8 +30,15 @@ public class Visiontrack : MonoBehaviour
         else
                 gameObject.transform.position = new Vector3(267.4f,1.8f,-17.3f);
             }
-            else
+                    else
+                    {
+                        if(Deathrise.lavarise >= -68.2)
+                        {
+                            gameObject.transform.position = new Vector3(141.3f,(Deathrise.lavarise+68.2f)*0.33f-6.3f,(Deathrise.lavarise+68.2f)*0.6f-47);
+                        }
+                        else
             gameObject.transform.position = new Vector3(141.3f,-6.3f,-47);
+                    }
         }
         else
         {

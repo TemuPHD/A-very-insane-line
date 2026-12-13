@@ -38,6 +38,7 @@ public class Player : MonoBehaviour
     private bool deathlock = false;
     private bool singleuse = false;
     private bool dualcheck = false;
+    private bool firstrun = true;
     
     // Start is called before the first frame update
     void Start()
@@ -176,10 +177,74 @@ public class Player : MonoBehaviour
         {
             if(Audioset == false){
             if(Gate.Stun == false){
+                if(firstrun == true){
+                if(Eleven == true)
+                    {
+                        UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,5.0f+(Ascents-11)*0.1f,0f);
+            ismoving = true;
+                    }
+                    else{
             UnityEngine.Rigidbody rb;
         rb = GetComponent<Rigidbody>();
             rb.velocity = new Vector3(0f,5.0f,0f);
             ismoving = true;
+                    }
+                }
+                    else
+                    {
+                        if(Player.Online == true){
+                        if(Player.Ascents < 2)
+                        {
+                            if(Eleven == true)
+                    {
+                        UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,5.0f+(Ascents-11)*0.1f,0f);
+            ismoving = true;
+                    }
+                    else{
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,7.5f,0f);
+            ismoving = true;
+                    }
+                        }
+                        else
+                        {
+                            if(Eleven == true)
+                    {
+                        UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,5.0f+(Ascents-11)*0.1f,0f);
+            ismoving = true;
+                    }
+                    else{
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,5.0f,0f);
+            ismoving = true;
+                    }
+                        }
+                        }
+                        else
+                        {
+                            if(Eleven == true)
+                    {
+                        UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,5.0f+(Ascents-11)*0.1f,0f);
+            ismoving = true;
+                    }
+                    else{
+            UnityEngine.Rigidbody rb;
+        rb = GetComponent<Rigidbody>();
+            rb.velocity = new Vector3(0f,5.0f,0f);
+            ismoving = true;
+                    }
+                        }
+                    }
             }
             }
             else
@@ -482,6 +547,7 @@ public class Player : MonoBehaviour
                     Flickerbar = false;
                     audio = false;
                     Eleven = false;
+                    firstrun = false;
                 }
         }
             

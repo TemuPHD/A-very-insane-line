@@ -7,6 +7,7 @@ public class Deathrise : MonoBehaviour
     AudioSource myAudioSource;
     Rigidbody m_Rigidbody;
     public static bool Charred = false;
+    public static float lavarise = 0;
     private bool spamprev = false;
     // Start is called before the first frame update
     void Start()
@@ -26,6 +27,7 @@ private void OnCollisionEnter(Collision collision)
     // Update is called once per frame
     void Update()
     {
+        lavarise = gameObject.transform.position.y;
         if(Player.lavatime == true)
         {
             if(Player.crankitup == false)
